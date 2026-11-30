@@ -1,7 +1,7 @@
 // All page content lives here. Edit text, then run: npm run build
 export const site = 'https://urdu-ai-writer-content.khuram042.workers.dev';
 export const pages = [
- { slug: '', title: 'Urdu Voice to Text and Content Writer | اردو وائس ٹو کونٹینٹ',
+{ slug: '', title: 'Urdu AI Writer – Voice to Text & AI Content Tools',
    desc: 'Speak in Urdu and get text, YouTube scripts, blog posts and social captions. Try it in your browser.',
    h1: 'اردو میں بولیں، تحریر پائیں',
    lead: 'مائیک دبائیں، اردو میں بات کریں، اور اپنی آواز کو متن، یوٹیوب اسکرپٹ، بلاگ یا سوشل میڈیا پوسٹ میں بدلیں۔',
