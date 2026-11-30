@@ -14,3 +14,99 @@ label{display:block;font-size:.9rem;color:var(--mute);margin-top:.5rem}
 textarea,.out{width:100%;min-height:9rem;font:inherit;padding:.75rem;border:1px solid var(--line);border-radius:.5rem;background:#fcfdfc}
 .out{white-space:pre-wrap;min-height:5rem}.msg{color:var(--rec);font-size:.9rem;margin:.5rem 0 0}
 footer{display:flex;gap:1.25rem;padding:2rem 1.25rem 3rem;margin-top:3rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--mute)}
+
+/* Responsive Design Improvements */
+
+body {
+  overflow-wrap: anywhere;
+}
+
+footer {
+  flex-wrap: wrap;
+}
+
+textarea {
+  max-width: 100%;
+  resize: vertical;
+}
+
+button {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+  header, main, footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  body {
+    font-size: 1rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    margin-top: 1.25rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  .lead {
+    font-size: 1.1rem;
+  }
+
+  .tool {
+    padding: 1rem;
+  }
+
+  nav {
+    gap: .5rem .75rem;
+  }
+
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .bar {
+    flex-direction: column;
+  }
+
+  .bar button {
+    width: 100%;
+  }
+
+  textarea, .out {
+    font-size: 1rem;
+  }
+
+  footer {
+    gap: .75rem;
+  }
+}
+
+/* Extra Small Mobile Screens */
+
+@media (max-width: 360px) {
+
+  header, main, footer {
+    padding-left: .75rem;
+    padding-right: .75rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .tool {
+    padding: .75rem;
+  }
+}
+
