@@ -11,7 +11,7 @@ const tool = p => !p.format ? '' : `<section class="tool" data-format="${p.forma
 <label for="src">آپ کا متن</label><textarea id="src" rows="6" placeholder="یہاں بولیں یا لکھیں..."></textarea>
 ${p.format === 'transcript' ? '' : '<label for="out">نتیجہ</label><div id="out" class="out" aria-live="polite"></div>'}
 <p id="msg" class="msg" role="status"></p></section><noscript><p>اس ٹول کے لیے جاوا اسکرپٹ ضروری ہے۔</p></noscript>`;
-const ld = p => p.slug ? '' : `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Urdu AI Writer', url: url(p), applicationCategory: 'UtilitiesApplication', operatingSystem: 'Web', browserRequirements: 'Requires JavaScript', inLanguage: ['ur', 'en'], description: p.desc })}</script>`;
+const ld = p => p.slug ? '' : `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Urdu AI Writer', url: url(p), applicationCategory: 'UtilitiesApplication', operatingSystem: 'Web', browserRequirements: 'Requires JavaScript', inLanguage: ['ur', 'en'], description: p.desc, isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } })}</script>`;
 for (const p of pages) {
   const dir = p.slug ? `dist/${p.slug}` : 'dist'; mkdirSync(dir, { recursive: true });
   writeFileSync(`${dir}/index.html`, `<!doctype html><html lang="ur" dir="rtl"><head><meta charset="utf-8">
