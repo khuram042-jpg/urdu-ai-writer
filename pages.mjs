@@ -2,7 +2,7 @@
 export const site = 'https://urdu-ai-writer-content.khuram042.workers.dev';
 export const pages = [
 { slug: '', title: 'Urdu AI Writer – Voice to Text & AI Content Tools',
-   desc: 'Speak in Urdu and get text, YouTube scripts, blog posts and social captions. Try it in your browser.',
+ desc: 'Convert Urdu voice to text with Urdu AI Writer. Create YouTube scripts, blog articles and social media captions using free online AI tools.',
    h1: 'اردو میں بولیں، تحریر پائیں',
    lead: 'مائیک دبائیں، اردو میں بات کریں، اور اپنی آواز کو متن، یوٹیوب اسکرپٹ، بلاگ یا سوشل میڈیا پوسٹ میں بدلیں۔',
    body: [`<h2>آپ کیا بنا سکتے ہیں</h2><ul><li><a href="/urdu-voice-to-text/">اردو وائس ٹو ٹیکسٹ</a>: بولیں اور متن کاپی کریں۔</li><li><a href="/urdu-youtube-script-generator/">یوٹیوب اسکرپٹ</a>: ٹائٹل، شروعاتی جملہ اور مکمل اسکرپٹ۔</li><li><a href="/urdu-blog-article-writer/">بلاگ آرٹیکل</a>: عنوانات اور میٹا ڈسکرپشن کے ساتھ مضمون۔</li><li><a href="/urdu-social-media-captions/">سوشل میڈیا پوسٹ</a>: فیس بک، انسٹاگرام اور لنکڈ ان کے لیے۔</li></ul>`,
