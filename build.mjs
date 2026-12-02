@@ -7,7 +7,7 @@ const url = p => `${site}/${p.slug ? p.slug + '/' : ''}`;
 const nav = pages.filter(p => ['', 'urdu-voice-to-text', 'urdu-youtube-script-generator', 'urdu-blog-article-writer', 'urdu-social-media-captions'].includes(p.slug))
   .map(p => `<a href="/${p.slug ? p.slug + '/' : ''}">${p.slug ? p.h1 : 'ہوم'}</a>`).join('');
 const tool = p => !p.format ? '' : `<section class="tool" data-format="${p.format}">
-<div class="bar"><button id="mic" type="button" aria-label="مائیک">🎙 بولیں</button>${p.format === 'transcript' ? '' : '<button id="gen" type="button" class="go">تحریر بنائیں</button>'}<button id="copy" type="button">کاپی</button></div>
+<div class="bar"><button id="mic" type="button" aria-label="مائیک">🎙 بولیں</button>${p.format === 'transcript' ? '' : '<button id="gen">تحریر بنائیں</button>" class="go">تحریر بنائیں</button>'}<button id="copy" type="button">کاپی</button></div>
 <label for="src">آپ کا متن</label><textarea id="src" rows="6" placeholder="یہاں بولیں یا لکھیں..."></textarea>
 ${p.format === 'transcript' ? '' : '<label for="out">نتیجہ</label><div id="out" class="out" aria-live="polite"></div>'}
 <p id="msg" class="msg" role="status"></p></section><noscript><p>اس ٹول کے لیے جاوا اسکرپٹ ضروری ہے۔</p></noscript>`;
