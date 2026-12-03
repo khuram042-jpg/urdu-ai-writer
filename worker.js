@@ -9,7 +9,7 @@ async function generate(request, env) {
   let b; try { b = await request.json(); } catch { return json({ error: 'Bad request' }, 400); }
   if (!b.text || b.text.length > 8000 || !P[b.format]) return json({ error: 'Invalid input' }, 400);
   if (!env.GEMINI_API_KEY) return json({ error: 'Server not configured' }, 500);
-  const model = env.GEMINI_MODEL || 'gemini-2.5-flash';
+ const model = env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
   const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
     method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
     body: JSON.stringify({ contents: [{ parts: [{ text: P[b.format] + '\n\nNotes:\n' + b.text }] }] })
