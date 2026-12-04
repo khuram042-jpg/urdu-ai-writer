@@ -1,8 +1,19 @@
+
 {
   "name": "urdu-ai-writer-content",
   "main": "worker.js",
   "compatibility_date": "2026-11-01",
   "keep_vars": true,
+
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true,
+      "persist": true
+    }
+  },
 
   "assets": {
     "directory": "./dist",
@@ -10,3 +21,4 @@
     "run_worker_first": ["/api/*"]
   }
 }
+
