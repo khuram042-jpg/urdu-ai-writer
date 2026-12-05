@@ -3,7 +3,9 @@ import { site, pages } from './pages.mjs';
 rmSync('dist', { recursive: true, force: true });
 mkdirSync('dist', { recursive: true });
 
-for (const f of ['style.css', 'app.js', 'consent.js', 'favicon.svg', 'og-image.jpg', '_headers', 'rate-limit-test.html', 'rate-limit-test.js']) cpSync(f, 'dist/' + f);
+
+for (const f of ['style.css', 'app.js', 'consent.js', 'favicon.svg', 'og-image.jpg', '_headers']) cpSync(f, 'dist/' + f);
+  
   
 const url = p => `${site}/${p.slug ? p.slug + '/' : ''}`;
 const nav = pages.filter(p => ['', 'urdu-voice-to-text', 'urdu-youtube-script-generator', 'urdu-blog-article-writer', 'urdu-social-media-captions'].includes(p.slug))
