@@ -112,10 +112,7 @@ export const pages = [
    <p><a href="/">Urdu AI Writer کے ہوم پیج پر واپس جائیں</a></p>`
 
    ] },
- { slug: 'about', title: 'About Urdu Voice-to-Content', desc: 'What this tool does, how it works, and its limits.',
-   h1: 'ہمارے بارے میں', lead: 'یہ اردو بولنے والے تخلیق کاروں کے لیے ایک چھوٹا سا ٹول ہے۔',
-   body: [`<p>آپ بولتے ہیں، براؤزر متن بناتا ہے، اور اے آئی اسے مطلوبہ شکل دیتا ہے۔ مقصد یہ ہے کہ اردو میں لکھنے کا پہلا مسودہ بنانے میں کم وقت لگے۔</p><h2>حدود</h2><p>آواز کی درستگی مائیک، لہجے اور شور پر منحصر ہے۔ اے آئی کی لکھی ہوئی تحریر میں غلطیاں ہو سکتی ہیں، اس لیے ہر نتیجہ خود دیکھ لیں اور حقائق کی تصدیق کریں۔</p><h2>رابطہ</h2><p>سوال یا مشورے کے لیے: <a href="mailto:khuram042@gmail.com">khuram042@gmail.com</a></p>`] },
-
+ 
  { slug: 'privacy', sitemap: false,
    title: 'Privacy Policy | Urdu AI Writer',
    desc: 'Learn how Urdu AI Writer handles voice input, AI-generated content, cookies, analytics and user privacy.',
