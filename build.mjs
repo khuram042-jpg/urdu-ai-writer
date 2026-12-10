@@ -13,7 +13,7 @@ const nav = pages.filter(p => ['', 'urdu-voice-to-text', 'urdu-youtube-script-ge
 const tool = p => !p.format ? '' : `<section class="tool" data-format="${p.format}">
 <div class="bar"><button id="mic" type="button" aria-label="مائیک">🎙 بولیں</button>${p.format === 'transcript' ? '' : '<button id="gen" type="button" class="go">تحریر بنائیں</button>'}<button id="copy" type="button">کاپی</button></div>
 <label for="src">آپ کا متن</label><textarea id="src" rows="6" placeholder="یہاں بولیں یا لکھیں..."></textarea>
-${p.format === 'transcript' ? '' : '<label for="out">نتیجہ</label><div id="out" class="out" aria-live="polite"></div>'}
+${p.format === 'transcript' ? '' : '<div id="out-label" class="out-label">نتیجہ</div><div id="out" class="out" role="region" aria-labelledby="out-label" aria-live="polite"></div>'}
 <p id="msg" class="msg" role="status"></p></section><noscript><p>اس ٹول کے لیے جاوا اسکرپٹ ضروری ہے۔</p></noscript>`;
 const ld = p => p.slug ? '' : `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Urdu AI Writer', url: url(p), applicationCategory: 'UtilitiesApplication', operatingSystem: 'Web', browserRequirements: 'Requires JavaScript', inLanguage: ['ur', 'en'], description: p.desc, isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } })}</script>`;
 for (const p of pages) {
