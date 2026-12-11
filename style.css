@@ -105,8 +105,177 @@ button {
     font-size: 1.6rem;
   }
 
-  .tool {
+ 
+/* AI Generated Output Formatting */
+
+.out {
+  direction: rtl;
+  text-align: right;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  line-height: 2;
+}
+
+/* AI Output Headings */
+
+.out h2,
+.out h3,
+.out h4 {
+  color: var(--brand);
+  font-weight: 700;
+  line-height: 1.9;
+  margin: 1.2rem 0 .5rem;
+  white-space: normal;
+}
+
+.out h2 {
+  font-size: 1.5rem;
+  padding-bottom: .35rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.out h3 {
+  font-size: 1.25rem;
+}
+
+.out h4 {
+  font-size: 1.1rem;
+}
+
+/* AI Output Paragraphs */
+
+.out p {
+  margin: .6rem 0;
+  line-height: 2;
+  white-space: pre-wrap;
+}
+
+/* Bold and Italic Text */
+
+.out strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.out em {
+  font-style: italic;
+}
+
+/* Bullet and Numbered Lists */
+
+.out ul,
+.out ol {
+  margin: .75rem 0;
+  padding-inline-start: 1.75rem;
+  padding-inline-end: 0;
+  white-space: normal;
+}
+
+.out ul {
+  list-style-type: disc;
+}
+
+.out ol {
+  list-style-type: decimal;
+}
+
+.out li {
+  margin: .3rem 0;
+  line-height: 2;
+}
+
+.out li::marker {
+  color: var(--brand);
+}
+
+/* Horizontal Dividers */
+
+.out hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 1.25rem 0;
+}
+
+/* Safe Code Block Styling */
+
+.out pre {
+  direction: ltr;
+  text-align: left;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  padding: .75rem;
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: pre;
+  overflow-wrap: normal;
+  font-size: .9rem;
+  line-height: 1.6;
+}
+
+.out code {
+  font-family: monospace;
+  font-size: .9em;
+}
+
+/* Output Spacing */
+
+.out > :first-child {
+  margin-top: 0;
+}
+
+.out > :last-child {
+  margin-bottom: 0;
+}
+
+/* Mobile AI Output Formatting */
+
+@media (max-width: 600px) {
+
+  .out {
     padding: .75rem;
+    font-size: 1rem;
+    line-height: 2;
+  }
+
+  .out h2 {
+    font-size: 1.3rem;
+  }
+
+  .out h3 {
+    font-size: 1.15rem;
+  }
+
+  .out h4 {
+    font-size: 1.05rem;
+  }
+
+  .out ul,
+  .out ol {
+    padding-inline-start: 1.4rem;
+  }
+
+  .out pre {
+    font-size: .8rem;
+    padding: .6rem;
+  }
+}
+
+/* Extra Small AI Output Screens */
+
+@media (max-width: 360px) {
+
+  .out {
+    padding: .6rem;
+  }
+
+  .out h2 {
+    font-size: 1.2rem;
+  }
+
+  .out h3 {
+    font-size: 1.1rem;
   }
 }
 
